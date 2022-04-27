@@ -1,6 +1,6 @@
 Some effort has to be put into place to implement suitable vinyl movement sensing.
 
-[This discussion on the ti e2e forum](https://e2e.ti.com/support/rf-microwave-group/rf-microwave/f/rf-microwave-forum/1060021/source-oscillator-frequency-multiplier-by-12000) lead to a suitable RF design for the vinyl to clock generation hardware. The following is taken directly from the forum :
+[This discussion on the ti e2e forum](https://e2e.ti.com/support/rf-microwave-group/rf-microwave/f/rf-microwave-forum/1060021/source-oscillator-frequency-multiplier-by-12000) lead to a suitable RF design for the vinyl to clock generation hardware. The following is taken directly from the forum and was proposed by Derek Payne, a TI RF engineer :
 
 In case you are unfamiliar, a mixer is a device which combines two frequencies to produce a third frequency, based on the results of some trigonometric identities. In this case (the most common), the mixer implements addition and subtraction. Typically we refer to a mixer by the RF port (high frequency), the IF port (intermediate frequency) and the LO port (local oscillator frequency). The operational direction of the mixer can vary, such that either RF or IF ports can be the input or output.
 
